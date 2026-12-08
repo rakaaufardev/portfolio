@@ -310,6 +310,15 @@ footer code { font-family: var(--mono); color: var(--text); }
   .fit-row { grid-template-columns: 1fr; }
   .site-nav ul a { padding-inline: .5rem; font-size: .86rem; }
 }
+@media (max-width: 640px) {
+  /* Hero actions: full-width button, then one tidy row of contact icons. */
+  .hero-actions .btn { flex: 1 1 100%; justify-content: center; }
+  .hero-actions { justify-content: space-between; }
+  .stats { grid-template-columns: 1fr 1fr; gap: .75rem; }
+  .stats li { padding: .9rem 1rem; }
+  .stats b { font-size: 1.35rem; }
+  .hero .kicker { font-size: .7rem; letter-spacing: .06em; }
+}
 @media (max-width: 520px) {
   .brand { display: none; }
   .site-nav ul { width: 100%; justify-content: space-between; }
