@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<!--
+  Raka Aufar Luthfan — portfolio
+  Hand-written: semantic HTML, modern CSS (styles.css), ~25 lines of vanilla JS (main.js).
+  No frameworks, no build step, no trackers. The only third-party request is the YouTube player, and only after you press play.
+  Served with a strict Content-Security-Policy (see vercel.json): no inline scripts or styles.
+  Works without JavaScript, follows your light/dark preference,
+  respects reduced motion, and prints as a clean CV (try Ctrl+P).
+-->
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Raka Aufar Luthfan — Game Programmer</title>
+<meta name="description" content="Game programmer in Jakarta working in Unity and Unreal Engine. 4+ years, three titles on Steam, builds for mobile, PC and Xbox.">
+<meta name="author" content="Raka Aufar Luthfan">
+<meta name="color-scheme" content="dark light">
+<meta name="theme-color" content="#0d1117" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+<meta property="og:type" content="profile">
+<meta property="og:title" content="Raka Aufar Luthfan — Game Programmer">
+<meta property="og:description" content="Game programmer in Jakarta working in Unity and Unreal Engine. 4+ years, three titles on Steam, builds for mobile, PC and Xbox.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230d1117'/%3E%3Ctext x='16' y='23' font-family='monospace' font-size='20' font-weight='700' text-anchor='middle' fill='%234ade80'%3ER%3C/text%3E%3C/svg%3E">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "Raka Aufar Luthfan",
+  "jobTitle": "Game Programmer",
+  "address": { "@type": "PostalAddress", "addressLocality": "Jakarta", "addressCountry": "ID" },
+  "alumniOf": { "@type": "CollegeOrUniversity", "name": "Universitas Islam Indonesia" },
+  "knowsAbout": ["Unity", "C#", "Unreal Engine", "Gameplay programming", "Gamification"],
+  "sameAs": [
+    "https://www.linkedin.com/in/rakaaufarluthfan",
+    "https://github.com/rakaaufardev",
+    "https://www.upwork.com/freelancers/~0107cd59be0b057e43"
+  ]
+}
+</script>
+
+<link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<nav class="site-nav" aria-label="Main">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Raka Aufar Luthfan, back to top">&lt;raka /&gt;</a>
+    <ul>
+      <li><a href="#fit">Strengths</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#experience">Experience</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main id="main">
+
+  <header class="hero" id="top">
+    <div class="wrap">
+      <p class="kicker">Game Programmer · Unity &amp; Unreal Engine · Jakarta</p>
+      <h1>Raka Aufar Luthfan</h1>
+      <p class="lead">
+        I build <strong>gameplay, systems and tools in Unity and Unreal Engine</strong>. Over 4+ years
+        I've worked on <strong>three titles on Steam</strong>, shipped builds for mobile, PC and Xbox,
+        and led an engine migration. I care about clean architecture, performance, and mechanics that feel right.
+      </p>
+
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#projects">See projects</a>
+        <a class="icon-link" href="#contact" data-contact="email" aria-label="Email Raka" title="Email">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+        </a>
+        <a class="icon-link" href="#contact" data-contact="whatsapp" target="_blank" rel="noopener noreferrer" aria-label="Chat with Raka on WhatsApp" title="WhatsApp">
+          <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M13.601 2.326A7.85 7.85 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.9 7.9 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.9 7.9 0 0 0 13.6 2.326zM7.994 14.521a6.6 6.6 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.56 6.56 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592m3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.73.73 0 0 0-.529.247c-.182.198-.691.677-.691 1.654s.71 1.916.81 2.049c.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232"/></svg>
+        </a>
+        <a class="icon-link" href="https://www.linkedin.com/in/rakaaufarluthfan" target="_blank" rel="noopener noreferrer" aria-label="Raka on LinkedIn" title="LinkedIn">
+          <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854zm4.943 12.248V6.169H2.542v7.225zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248S2.4 3.226 2.4 3.934c0 .694.521 1.248 1.327 1.248zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016l.016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225z"/></svg>
+        </a>
+        <a class="icon-link" href="https://github.com/rakaaufardev" target="_blank" rel="noopener noreferrer" aria-label="Raka on GitHub" title="GitHub">
+          <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0c4.42 0 8 3.58 8 8a8.013 8.013 0 0 1-5.45 7.59c-.4.08-.55-.17-.55-.38 0-.27.01-1.13.01-2.2 0-.75-.25-1.23-.54-1.48 1.78-.2 3.65-.88 3.65-3.95 0-.88-.31-1.59-.82-2.15.08-.2.36-1.02-.08-2.12 0 0-.67-.22-2.2.82-.64-.18-1.32-.27-2-.27-.68 0-1.36.09-2 .27-1.53-1.03-2.2-.82-2.2-.82-.44 1.1-.16 1.92-.08 2.12-.51.56-.82 1.28-.82 2.15 0 3.06 1.86 3.75 3.64 3.95-.23.2-.44.55-.51 1.07-.46.21-1.61.55-2.33-.66-.15-.24-.6-.83-1.23-.82-.67.01-.27.38.01.53.34.19.73.9.82 1.13.16.45.68 1.31 2.69.94 0 .67.01 1.3.01 1.49 0 .21-.15.45-.55.38A7.995 7.995 0 0 1 0 8c0-4.42 3.58-8 8-8Z"/></svg>
+        </a>
+        <a class="icon-link" href="https://www.upwork.com/freelancers/~0107cd59be0b057e43" target="_blank" rel="noopener noreferrer" aria-label="Raka on Upwork" title="Upwork">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.561 13.158c-1.102 0-2.135-.467-3.074-1.227l.228-1.076.008-.042c.207-1.143.849-3.06 2.839-3.06 1.492 0 2.703 1.212 2.703 2.703-.001 1.489-1.212 2.702-2.704 2.702zm0-8.14c-2.539 0-4.51 1.649-5.31 4.366-1.22-1.834-2.148-4.036-2.687-5.892H7.828v7.112c-.002 1.406-1.141 2.546-2.547 2.548-1.405-.002-2.543-1.143-2.545-2.548V3.492H0v7.112c0 2.914 2.37 5.303 5.281 5.303 2.913 0 5.283-2.389 5.283-5.303v-1.19c.529 1.107 1.182 2.229 1.974 3.221l-1.673 7.873h2.797l1.213-5.71c1.063.679 2.285 1.109 3.686 1.109 3 0 5.439-2.452 5.439-5.45 0-3-2.439-5.439-5.439-5.439z"/></svg>
+        </a>
+      </div>
+
+      <ul class="stats">
+        <li><b>4+ yrs</b><span>professional game development</span></li>
+        <li><b>3</b><span>titles on Steam</span></li>
+        <li><b>Unity</b><span>Certified Associate: Game Developer</span></li>
+        <li><b>S.Kom</b><span>Informatics, Universitas Islam Indonesia</span></li>
+      </ul>
+    </div>
+  </header>
+
+  <section id="fit" aria-labelledby="fit-title">
+    <div class="wrap">
+      <p class="kicker">Strengths</p>
+      <h2 id="fit-title">What I do</h2>
+      <p class="section-intro">The work I get hired for, and where I have done it.</p>
+
+      <dl class="fit section-body">
+        <div class="fit-row reveal">
+          <dt>Gameplay programming</dt>
+          <dd>4+ years building player controls, combat, NPC behavior, puzzles, UI and core systems at 4Happy Studio, VisualDART, Hiscory and for Upwork clients.</dd>
+        </div>
+        <div class="fit-row reveal">
+          <dt>Unity &amp; Unreal Engine</dt>
+          <dd>Unity and C# as my main stack (Unity Certified Associate), plus Unreal Engine 4 and 5 with Blueprints and C++ on client projects. Led a studio's migration to UE5.</dd>
+        </div>
+        <div class="fit-row reveal">
+          <dt>Multi-platform &amp; optimization</dt>
+          <dd><em>Teller's Duty</em> targets PC, Android and Xbox from one Unity codebase; <em>Finding Momo</em> on mobile; physics, rendering and performance work on <em>Let Me Out</em>.</dd>
+        </div>
+        <div class="fit-row reveal">
+          <dt>Game design &amp; gamification</dt>
+          <dd>Wrote game design documents and defined core design principles for a new title. <a href="https://journal.uii.ac.id/AUTOMATA/article/view/19432" target="_blank" rel="noopener noreferrer">Published research</a> on a gamified evaluation system for learning.</dd>
+        </div>
+        <div class="fit-row reveal">
+          <dt>Services &amp; SDK integration</dt>
+          <dd>Steamworks SDK in three titles; Google Play login and online leaderboards; researched PlayFab, Azure and Unity Analytics; JSON data handling; web stack experience in PHP, JavaScript and SQL.</dd>
+        </div>
+        <div class="fit-row reveal">
+          <dt>Debugging &amp; teamwork</dt>
+          <dd>Diagnose and fix issues across platforms and PC configurations; led team R&amp;D; daily work with designers and artists over Git and Perforce.</dd>
+        </div>
+      </dl>
+    </div>
+  </section>
+
+  <section id="projects" aria-labelledby="projects-title">
+    <div class="wrap">
+      <p class="kicker">Selected work</p>
+      <h2 id="projects-title">Projects</h2>
+      <p class="section-intro">Shipped and in-development titles, plus research. Each card says what I personally built.</p>
+
+      <div class="grid section-body">
+
+        <article class="card project reveal">
+          <video class="cover" controls muted playsinline preload="none" poster="media/tellers-duty.jpg" width="854" height="480" aria-label="Teller's Duty gameplay trailer (no sound)">
+            <source src="media/tellers-duty.mp4" type="video/mp4">
+            <a href="media/tellers-duty.mp4">Watch the Teller's Duty gameplay trailer</a>
+          </video>
+          <div class="card-head">
+            <p class="meta">Hiscory · May 2025 – present</p>
+            <span class="badge">On Steam</span>
+          </div>
+          <h3>Teller's Duty</h3>
+          <p>A 1980s bank-teller sim: follow absurd government policies, handle tough customers and make moral choices while saving for your mother's medical bills. Built for PC, Android and Xbox.</p>
+          <p class="role-label">My role</p>
+          <ul>
+            <li>Implemented core gameplay features; optimized player interactions and mechanics</li>
+            <li>Platform porting for PC, Android and Xbox</li>
+            <li>Integrated Steamworks SDK and debugged across platforms</li>
+            <li>Game data pipeline in JSON</li>
+          </ul>
+          <a class="card-link" href="https://store.steampowered.com/app/3428570/Tellers_Duty/" target="_blank" rel="noopener noreferrer">View on Steam</a>
+          <ul class="tags">
+            <li class="tech">Unity</li><li class="tech">C#</li>
+            <li>Android</li><li>PC</li><li>Xbox</li><li>Steamworks</li>
+          </ul>
+        </article>
+
+        <article class="card project reveal">
+          <video class="cover" controls muted playsinline preload="none" poster="media/let-me-out.jpg" width="854" height="480" aria-label="Let Me Out gameplay trailer (no sound)">
+            <source src="media/let-me-out.mp4" type="video/mp4">
+            <a href="media/let-me-out.mp4">Watch the Let Me Out gameplay trailer</a>
+          </video>
+          <div class="card-head">
+            <p class="meta">4Happy Studio · Oct 2022 – May 2024</p>
+            <span class="badge">On Steam</span>
+          </div>
+          <h3>Let Me Out</h3>
+          <p>An atmospheric puzzle adventure for PC that I helped take from early prototype through public playtests to release.</p>
+          <p class="role-label">My role</p>
+          <ul>
+            <li>Core mechanics: player movement, NPC behavior, interactive puzzle elements</li>
+            <li>Optimized gameplay physics and event-driven interactions</li>
+            <li>Steamworks SDK for online features and distribution; save data via JSON serialization</li>
+            <li>R&amp;D on PlayFab, Azure and Unity Analytics; led the UE5 migration research</li>
+          </ul>
+          <a class="card-link" href="https://store.steampowered.com/app/1269520/Let_Me_Out/" target="_blank" rel="noopener noreferrer">View on Steam</a>
+          <ul class="tags">
+            <li class="tech">Unity</li><li class="tech">C#</li>
+            <li>PlayFab</li><li>Steamworks</li><li>JSON</li>
+          </ul>
+        </article>
+
+        <article class="card project reveal">
+          <div class="cover cover-embed">
+            <img src="media/sha-war-ma.jpg" width="1552" height="873" alt="SHA-WAR-MA! key art" loading="lazy" decoding="async">
+            <a class="play" href="https://www.youtube.com/watch?v=4HpqwXWH9xA" data-youtube="4HpqwXWH9xA" target="_blank" rel="noopener noreferrer" aria-label="Play the SHA-WAR-MA! gameplay video (YouTube)">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+            </a>
+          </div>
+          <div class="card-head">
+            <p class="meta">Upwork client · freelance</p>
+            <span class="badge">Kickstarter</span>
+          </div>
+          <h3>SHA-WAR-MA!</h3>
+          <p>An action game campaigning on Kickstarter. I built the foundation of its combat.</p>
+          <p class="role-label">My role</p>
+          <ul>
+            <li>Implemented the weapon system</li>
+            <li>Built the attack mechanics</li>
+            <li>Set up hitboxes and hit detection</li>
+          </ul>
+          <a class="card-link" href="https://www.kickstarter.com/projects/614269308/sha-war-ma" target="_blank" rel="noopener noreferrer">View on Kickstarter</a>
+          <ul class="tags">
+            <li class="tech">Unreal Engine 5</li>
+            <li>Combat</li><li>Weapons</li><li>Hitboxes</li>
+          </ul>
+        </article>
+
+        <article class="card project reveal">
+          <video class="cover" controls muted playsinline preload="none" poster="media/impartial.jpg" width="854" height="480" aria-label="Impartial release trailer (no sound)">
+            <source src="media/impartial.mp4" type="video/mp4">
+            <a href="media/impartial.mp4">Watch the Impartial release trailer</a>
+          </video>
+          <div class="card-head">
+            <p class="meta">Upwork client · Oct 2025 – Sep 2026</p>
+            <span class="badge">On Steam</span>
+          </div>
+          <h3>Impartial</h3>
+          <p>A short 2D narrative PC game: play a conflict resolver settling moral dilemmas between the police and superheroes in Neo-Victorian London.</p>
+          <p class="role-label">My role</p>
+          <ul>
+            <li>Finished programming the demo: core gameplay features in Blueprints</li>
+            <li>Polished mechanics and wired in sound and dialogue</li>
+            <li>Integrated Steamworks SDK; bug fixing</li>
+            <li>Client rating: 5.0 out of 5 on Upwork</li>
+          </ul>
+          <a class="card-link" href="https://store.steampowered.com/app/3420000/Impartial/" target="_blank" rel="noopener noreferrer">View on Steam</a>
+          <ul class="tags">
+            <li class="tech">Unreal Engine 4</li><li class="tech">Blueprint</li>
+            <li>2D</li><li>Steamworks</li>
+          </ul>
+        </article>
+
+        <article class="card project reveal">
+          <div class="card-head">
+            <p class="meta">Research · AUTOMATA, UII · 2021</p>
+            <span class="badge">Publication</span>
+          </div>
+          <h3>Gamified Evaluation System for Qur'an Memorization</h3>
+          <p>A gamification-based system that monitors and motivates students' progress memorizing short surahs, applying points, progress tracking and feedback loops to learning.</p>
+          <a class="card-link" href="https://journal.uii.ac.id/AUTOMATA/article/view/19432" target="_blank" rel="noopener noreferrer">Read the paper</a>
+          <ul class="tags">
+            <li>EdTech</li><li>Gamification</li><li>Research</li>
+          </ul>
+        </article>
+
+        <article class="card project reveal">
+          <div class="card-head">
+            <p class="meta">VisualDART Co., Ltd. · 2025</p>
+          </div>
+          <h3>Finding Momo</h3>
+          <p>A mobile game built on site in Jakarta.</p>
+          <p class="role-label">My role</p>
+          <ul>
+            <li>Implemented gameplay</li>
+            <li>Built the login system</li>
+            <li>Online leaderboard with Google Play integration</li>
+            <li>Diagnosed and fixed bugs and technical problems on devices</li>
+          </ul>
+          <ul class="tags">
+            <li class="tech">Unity</li><li class="tech">C#</li>
+            <li>Android</li><li>Google Play Services</li><li>Leaderboards</li>
+          </ul>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="experience" aria-labelledby="experience-title">
+    <div class="wrap">
+      <p class="kicker">Career</p>
+      <h2 id="experience-title">Experience</h2>
+
+      <ol class="timeline section-body">
+        <li class="reveal">
+          <h3>Game Developer <span>· <a href="https://www.upwork.com/freelancers/~0107cd59be0b057e43" target="_blank" rel="noopener noreferrer">Upwork</a> (freelance)</span></h3>
+          <p class="meta">Oct 2025 – present · Remote</p>
+          <ul>
+            <li>Rising Talent, identity-verified, 5.0 client rating</li>
+            <li>Gameplay features, UI and core systems in Unity and Unreal Engine for clients</li>
+            <li><em>Impartial</em> (Steam, UE4): core gameplay and Steamworks SDK integration</li>
+            <li><em>SHA-WAR-MA!</em> (Kickstarter, UE5): weapons, attack mechanics and hitboxes</li>
+          </ul>
+        </li>
+        <li class="reveal">
+          <h3>Game Programmer <span>· Hiscory</span></h3>
+          <p class="meta">May 2025 – present · Remote</p>
+          <ul>
+            <li>Developing <em>Teller's Duty</em> for PC, Android and Xbox: core gameplay, platform porting and interaction optimization</li>
+            <li>Steamworks SDK integration and cross-platform debugging</li>
+          </ul>
+        </li>
+        <li class="reveal">
+          <h3>Game Developer Staff <span>· VisualDART Co., Ltd.</span></h3>
+          <p class="meta">Jan 2025 – Mar 2025 · Jakarta, on-site</p>
+          <ul>
+            <li>Created the mobile game <em>Finding Momo</em>: gameplay, login system and an online leaderboard with Google Play integration</li>
+            <li>Diagnosed, analyzed and fixed bugs and technical problems</li>
+          </ul>
+        </li>
+        <li class="reveal">
+          <h3>Game Programmer <span>· 4Happy Studio</span></h3>
+          <p class="meta">Oct 2022 – May 2024 · Batam</p>
+          <ul>
+            <li>Designed and maintained core gameplay systems for <em>Let Me Out</em>: player controls, AI behavior, physics and game rules</li>
+            <li>Developed and optimized graphics algorithms and render pipelines</li>
+            <li>R&amp;D on Steamworks SDK, Unity Analytics, Azure and PlayFab</li>
+            <li>Led research and execution of the migration to Unreal Engine 5; wrote game design documents for a new unannounced title</li>
+          </ul>
+        </li>
+        <li class="reveal">
+          <h3>Volunteer <span>· Game Developer Batam</span></h3>
+          <p class="meta">Mar 2023 – present</p>
+          <ul>
+            <li>Helping grow Batam's game-development community and talent ecosystem</li>
+          </ul>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="skills" aria-labelledby="skills-title">
+    <div class="wrap">
+      <p class="kicker">Toolbox</p>
+      <h2 id="skills-title">Skills &amp; credentials</h2>
+
+      <div class="skills section-body">
+        <div class="card reveal">
+          <h3>Engines &amp; languages</h3>
+          <ul class="tags">
+            <li class="tech">Unity</li><li class="tech">C#</li><li class="tech">Unreal Engine 5</li>
+            <li class="tech">C++</li><li class="tech">Blueprint</li><li class="tech">Python</li>
+            <li class="tech">PHP</li><li class="tech">JavaScript</li><li class="tech">Flutter</li><li class="tech">SQL</li>
+          </ul>
+        </div>
+        <div class="card reveal">
+          <h3>Platforms &amp; services</h3>
+          <ul class="tags">
+            <li>Android</li><li>PC / Steam</li><li>Xbox</li><li>Steamworks</li><li>Google Play Services</li><li>PlayFab</li>
+            <li>Azure</li><li>Unity Analytics</li><li>JSON</li><li>Git</li><li>Perforce</li>
+          </ul>
+        </div>
+        <div class="card reveal">
+          <h3>Credentials &amp; languages</h3>
+          <ul>
+            <li><a href="https://www.credly.com/badges/c3883ea2-6f74-42eb-85de-173fbd9dcb68" target="_blank" rel="noopener noreferrer">Unity Certified Associate: Game Developer</a> (2024–2027)</li>
+            <li><a href="https://drive.google.com/file/d/1_6fS70VLjYCjftfvNhbNzKHGoXZNVWtx/view?usp=sharing" target="_blank" rel="noopener noreferrer">Dicoding: Developing iOS Game for Learning</a> (2022)</li>
+            <li>Bachelor's degree in Informatics, Universitas Islam Indonesia: algorithms &amp; data structures, machine learning, mobile &amp; web development</li>
+            <li>Languages: Indonesian (native), English (conversational)</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact" aria-labelledby="contact-title">
+    <div class="wrap">
+      <p class="kicker">Contact</p>
+      <h2 id="contact-title">Let's build something worth playing</h2>
+      <p class="section-intro">Based in Jakarta. Available for on-site, remote or hybrid work.</p>
+
+      <noscript><p class="section-intro">Email and WhatsApp need JavaScript to open. LinkedIn, GitHub and Upwork work without it.</p></noscript>
+
+      <ul class="contact-links">
+        <li>
+          <a class="icon-link lg" href="#contact" data-contact="email" aria-label="Email Raka" title="Email">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>
+          </a>
+        </li>
+        <li>
+          <a class="icon-link lg" href="#contact" data-contact="whatsapp" target="_blank" rel="noopener noreferrer" aria-label="Chat with Raka on WhatsApp" title="WhatsApp">
+            <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M13.601 2.326A7.85 7.85 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.9 7.9 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.9 7.9 0 0 0 13.6 2.326zM7.994 14.521a6.6 6.6 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.56 6.56 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592m3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.73.73 0 0 0-.529.247c-.182.198-.691.677-.691 1.654s.71 1.916.81 2.049c.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232"/></svg>
+          </a>
+        </li>
+        <li>
+          <a class="icon-link lg" href="https://www.linkedin.com/in/rakaaufarluthfan" target="_blank" rel="noopener noreferrer" aria-label="Raka on LinkedIn" title="LinkedIn">
+            <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854zm4.943 12.248V6.169H2.542v7.225zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248S2.4 3.226 2.4 3.934c0 .694.521 1.248 1.327 1.248zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016l.016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225z"/></svg>
+          </a>
+        </li>
+        <li>
+          <a class="icon-link lg" href="https://github.com/rakaaufardev" target="_blank" rel="noopener noreferrer" aria-label="Raka on GitHub" title="GitHub">
+            <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0c4.42 0 8 3.58 8 8a8.013 8.013 0 0 1-5.45 7.59c-.4.08-.55-.17-.55-.38 0-.27.01-1.13.01-2.2 0-.75-.25-1.23-.54-1.48 1.78-.2 3.65-.88 3.65-3.95 0-.88-.31-1.59-.82-2.15.08-.2.36-1.02-.08-2.12 0 0-.67-.22-2.2.82-.64-.18-1.32-.27-2-.27-.68 0-1.36.09-2 .27-1.53-1.03-2.2-.82-2.2-.82-.44 1.1-.16 1.92-.08 2.12-.51.56-.82 1.28-.82 2.15 0 3.06 1.86 3.75 3.64 3.95-.23.2-.44.55-.51 1.07-.46.21-1.61.55-2.33-.66-.15-.24-.6-.83-1.23-.82-.67.01-.27.38.01.53.34.19.73.9.82 1.13.16.45.68 1.31 2.69.94 0 .67.01 1.3.01 1.49 0 .21-.15.45-.55.38A7.995 7.995 0 0 1 0 8c0-4.42 3.58-8 8-8Z"/></svg>
+          </a>
+        </li>
+        <li>
+          <a class="icon-link lg" href="https://www.upwork.com/freelancers/~0107cd59be0b057e43" target="_blank" rel="noopener noreferrer" aria-label="Raka on Upwork" title="Upwork">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.561 13.158c-1.102 0-2.135-.467-3.074-1.227l.228-1.076.008-.042c.207-1.143.849-3.06 2.839-3.06 1.492 0 2.703 1.212 2.703 2.703-.001 1.489-1.212 2.702-2.704 2.702zm0-8.14c-2.539 0-4.51 1.649-5.31 4.366-1.22-1.834-2.148-4.036-2.687-5.892H7.828v7.112c-.002 1.406-1.141 2.546-2.547 2.548-1.405-.002-2.543-1.143-2.545-2.548V3.492H0v7.112c0 2.914 2.37 5.303 5.281 5.303 2.913 0 5.283-2.389 5.283-5.303v-1.19c.529 1.107 1.182 2.229 1.974 3.221l-1.673 7.873h2.797l1.213-5.71c1.063.679 2.285 1.109 3.686 1.109 3 0 5.439-2.452 5.439-5.45 0-3-2.439-5.439-5.439-5.439z"/></svg>
+          </a>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>© 2026 Raka Aufar Luthfan</p>
+  </div>
+</footer>
+
+<script src="main.js" defer></script>
+</body>
+</html>
