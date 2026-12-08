@@ -212,6 +212,9 @@ h1 { font-size: clamp(2.4rem, 7vw, 4.25rem); letter-spacing: -.03em; }
   background: var(--surface-2);
 }
 
+/* Wide logo art that would lose its edges when cropped: show it whole instead. */
+.cover-fit { object-fit: contain; background: #000; }
+
 /* YouTube facade: only the poster loads up front. The player (and any YouTube
    request) is created when the visitor presses play. */
 .cover-embed { position: relative; overflow: hidden; }
