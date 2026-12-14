@@ -1,8 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://rakaaufarluthfan.dev/</loc>
     <lastmod>2026-12-14</lastmod>
     <image:image><image:loc>https://rakaaufarluthfan.dev/media/og.png</image:loc></image:image>
+    <video:video>
+      <video:thumbnail_loc>https://rakaaufarluthfan.dev/media/impartial.jpg</video:thumbnail_loc>
+      <video:title>Impartial release trailer</video:title>
+      <video:description>Release trailer of Impartial, a short 2D narrative PC game.</video:description>
+      <video:content_loc>https://rakaaufarluthfan.dev/media/impartial.mp4</video:content_loc>
+      <video:duration>54</video:duration>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://rakaaufarluthfan.dev/media/halu-the-phoenix.jpg</video:thumbnail_loc>
+      <video:title>Haze of Lucidity (Halu): The Phoenix gameplay teaser</video:title>
+      <video:description>Gameplay teaser of a psychological horror game in Unreal Engine 5.</video:description>
+      <video:content_loc>https://rakaaufarluthfan.dev/media/halu-the-phoenix.mp4</video:content_loc>
+      <video:duration>54</video:duration>
+    </video:video>
   </url>
 </urlset>
