@@ -284,6 +284,7 @@ footer {
   padding-block: 2rem; border-top: 1px solid var(--border);
   text-align: center; color: var(--muted); font-size: .85rem;
 }
+.footer-links { margin-bottom: .6rem; }
 footer code { font-family: var(--mono); color: var(--text); }
 
 /* ── Motion ────────────────────────────────────────────────

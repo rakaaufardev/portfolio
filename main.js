@@ -2,7 +2,7 @@
   'use strict';
 
   // Scroll-spy: highlight the nav link of the section currently being read.
-  const links = [...document.querySelectorAll('.site-nav ul a')];
+  const links = [...document.querySelectorAll('.site-nav ul a')].filter((a) => document.getElementById(a.hash.slice(1)));
   const sections = links.map((a) => document.getElementById(a.hash.slice(1)));
 
   const update = () => {

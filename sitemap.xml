@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://rakaaufarluthfan.dev/</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-28</lastmod>
     <image:image><image:loc>https://rakaaufarluthfan.dev/media/og.png</image:loc></image:image>
     <video:video>
       <video:thumbnail_loc>https://rakaaufarluthfan.dev/media/impartial.jpg</video:thumbnail_loc>
@@ -18,5 +18,17 @@
       <video:content_loc>https://rakaaufarluthfan.dev/media/halu-the-phoenix.mp4</video:content_loc>
       <video:duration>54</video:duration>
     </video:video>
+  </url>
+  <url>
+    <loc>https://rakaaufarluthfan.dev/unity-game-developer</loc>
+    <lastmod>2026-12-28</lastmod>
+  </url>
+  <url>
+    <loc>https://rakaaufarluthfan.dev/unreal-engine-developer</loc>
+    <lastmod>2026-12-28</lastmod>
+  </url>
+  <url>
+    <loc>https://rakaaufarluthfan.dev/jasa-pembuatan-game</loc>
+    <lastmod>2026-12-28</lastmod>
   </url>
 </urlset>
